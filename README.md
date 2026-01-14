@@ -37,7 +37,9 @@ This app is perfect for:
 
 ---
 ## 👀 Preview Here’s how the To‑Do List looks in action:
-![Image](https://github.com/user-attachments/assets/4db82bed-3958-4e49-b85d-f73cf0ec18fd)
+![Internet_20260114_141137.gif](https://github.com/user-attachments/assets/85331727-2898-43f9-8dde-b7f1fb813ded)
+
+
 
 
 ---
